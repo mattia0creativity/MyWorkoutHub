@@ -1,0 +1,219 @@
+:root {
+  --accent-color: #ff5722;
+  --accent-hover: #e64a19;
+  --card-bg: #2c2c2c;
+  --text-color: #fff;
+  --placeholder-color: #fff;
+  --card-hover-shadow: rgba(0, 0, 0, 0.4);
+  --card-text-color: #ccc;
+  --card-footer-bg: rgba(255, 255, 255, 0.05);
+  --input-bg: rgba(255, 255, 255, 0.1);
+  --input-bg-focus: rgba(255, 255, 255, 0.15);
+}
+
+
+main {
+  padding-top: 3rem;
+  padding-bottom: 120px;
+}
+
+h1 {
+  font-size: 2.2rem;
+  color: var(--text-color);
+}
+
+.fs-5.text-muted {
+  margin-bottom: 1rem;
+}
+
+#aggiungiCorsoBtn,
+.btn-modifica {
+  display: none;
+}
+
+#aggiungiCorsoBtn {
+  background-color: var(--accent-color);
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 0.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+  min-width: 150px;
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  z-index: 1000;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+#aggiungiCorsoBtn:hover {
+  background-color: var(--accent-hover);
+  transform: translateY(-2px);
+}
+
+
+.card,
+.modal-content {
+  background-color: var(--card-bg);
+  color: var(--text-color);
+  border: none;
+}
+
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.01);
+  box-shadow: 0 10px 20px var(--card-hover-shadow);
+}
+
+.card-img-top,
+.corso-img {
+  height: 200px;
+  object-fit: cover;
+}
+
+.card-body {
+  padding: 1.2rem;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 0.5rem;
+}
+
+.card-text {
+  font-size: 0.95rem;
+  color: var(--card-text-color);
+}
+
+.card-footer {
+  background-color: var(--card-footer-bg);
+  border-top: none;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+
+.modal-title,
+.form-label {
+  color: var(--text-color) !important;
+  font-weight: bold;
+}
+
+
+.input-group {
+  max-width: 500px;
+}
+
+.input-group,
+.form-control,
+.input-group .form-control,
+.input-group-text,
+textarea.form-control,
+input.form-control {
+  background-color: var(--input-bg);
+  color: var(--text-color) !important;
+  border: none;
+  transition: background-color 0.3s ease;
+}
+
+.form-control:focus,
+.input-group .form-control:focus,
+textarea.form-control:focus,
+input.form-control:focus {
+  background-color: var(--input-bg-focus);
+  color: var(--text-color) !important;
+}
+
+textarea.form-control:not(:placeholder-shown),
+input.form-control:not(:placeholder-shown),
+.form-control::placeholder {
+  color: var(--placeholder-color) !important;
+  opacity: 1;
+}
+
+
+.favorite-btn {
+  border: none;
+  background: transparent;
+  font-size: 1.1rem;
+  transition: color 0.3s ease;
+}
+
+.favorite-btn i.bi-heart-fill {
+  color: red;
+}
+
+@media (max-width: 767px) {
+  .main-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  #aggiungiCorsoBtn {
+    font-size: 0.9rem;
+    padding: 0.5rem 1rem;
+  }
+
+  .input-group {
+    max-width: 100%;
+  }
+}
+
+.btn-close {
+  filter: invert(1);
+}
+
+.bi-pencil{
+  color: orange;
+}
+
+
+.position-relative {
+  position: relative;
+}
+
+.card.blurred {
+  filter: blur(4px);
+  opacity: 0.7;
+  pointer-events: none;
+}
+
+.overlay-accesso {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  z-index: 2;
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  font-weight: bold;
+  text-align: center;
+  padding: 1rem;
+  cursor: default;
+}
+
+.form-select-dark,
+.form-control-dark {
+  background-color: #343a40 !important;
+  color: #fff !important;
+  border-color: #495057 !important;
+}
+
+.form-select-dark option {
+  background-color: #212529 !important;
+  color: #fff !important;
+}
+

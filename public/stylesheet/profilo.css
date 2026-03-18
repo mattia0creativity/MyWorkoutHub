@@ -1,0 +1,50 @@
+main {
+  background-color: #1a1a1a;
+  color: white;
+}
+
+.tab-content {
+  padding-top: 1rem;
+}
+
+.hidden-form {
+  display: none;
+}
+
+
+
+
+
+#rowsContainer .form-control {
+  background-color: #ffffff;
+  color: #000000;
+}
+
+
+#logEsercizi .alert {
+  background-color: #ffffff;
+  color: #fff;
+  border: none;
+}
+
+
+#savedCourses .profilo-card,
+#savedSchede .profilo-card {
+  background-color: #2c2c2c;
+  border: none;
+}
+
+
+
+.scroll-muscoli {
+  max-width: 200px;
+  overflow-x: auto;
+  white-space: nowrap;
+}
+
+
+.card-img-top{
+  max-height: 200px;
+}
+
+

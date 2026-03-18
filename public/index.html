@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <!-- icona del sito -->
+  <link rel="icon" type="image/x-icon" href="./foto/gym-3626589_1280.webp" />
+  <!-- Titolo -->
+  <title>MyWorkoutHub</title>
+  <!--Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <!--Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+  <!-- Stile CSS base applicabile a tutte le pagine -->
+  <link rel="stylesheet" href="./stylesheet/base.css" />
+  <!-- Script per il routing client-side (page.js) -->
+  <script src="https://unpkg.com/page/page.mjs" type="module"></script>
+
+</head>
+
+<body>
+  <!-- Navbar principale -->
+  <nav id="navbar" class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="#" data-page="home">MyWorkoutHub</a>
+      <!-- Bottone mobile per aprire il menu laterale nel caso siamo su schermi piccoli -->
+      <button class="btn text-white d-lg-none" id="openMenuBtn">
+        <i class="bi bi-list"></i>
+      </button>
+
+      <!-- Link di navigazione desktop -->
+      <div class="d-none d-lg-flex align-items-center" id="navbarNav">
+        <ul class="navbar-nav ms-auto me-3">
+          <li class="nav-item"><a class="nav-link" href="#" data-page="home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-page="corsi">Corsi</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-page="schede">Schede</a></li>
+          <li class="nav-item"><a class="nav-link " href="#" data-page="esercizi">Esercizi per muscolo</a></li>
+          <li class="nav-item">
+            <a class="nav-link" href="#" data-page="profilo"><i class="bi bi-person"></i></a>
+          </li>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Pulsanti di registrazione/accesso (solo se non autenticato) -->
+  <div class="auth-buttons" id="authButtons">
+    <a href="#" class="btn btn-custom text-white" data-page="registro">Registrati</a>
+    <a href="#" class="btn btn-custom text-white" data-page="accesso">Accesso</a>
+  </div>
+
+  <!-- Menu mobile con link e pulsanti nel caso siamo su schermi piccoli -->
+  <div id="mobileMenu" class="mobile-menu">
+    <button id="closeMenuBtn" class="close-menu"><i class="bi bi-x-lg"></i></button>
+    <ul class="mobile-nav-links">
+      <li><a href="#" data-page="home">Home</a></li>
+      <li><a href="#" data-page="corsi">Corsi</a></li>
+      <li><a href="#" data-page="schede">Schede</a></li>
+      <li><a href="#" data-page="esercizi">Esercizi per muscolo</a></li>
+      <li><a href="#" data-page="profilo">Profilo</a></li>
+    </ul>
+    <div class="mobile-auth-buttons">
+      <a href="#" data-page="registro" class="btn btn-custom w-100 mb-2">Registrati</a>
+      <a href="#" data-page="accesso" class="btn btn-custom w-100">Accesso</a>
+    </div>
+  </div>
+
+  <!-- Contenuto Dinamico -->
+  <main id="app" class="main"></main>
+
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-4">
+    <p class="mb-0">&copy; 2025 MyWorkoutHub. Tutti i diritti riservati.</p>
+    <div class="mt-2">
+      <a href="#" class="text-white me-3"><i class="bi bi-facebook fs-4"></i></a>
+      <a href="#" class="text-white me-3"><i class="bi bi-instagram fs-4"></i></a>
+      <a href="#" class="text-white"><i class="bi bi-youtube fs-4"></i></a>
+    </div>
+  </footer>
+  <!-- Applicazione JavaScript principale (classe App + routing) -->
+  <script type="module" src="./javascript/app.js"></script>
+  <script type="module" src="./javascript/main.js"></script>
+  <!-- Bootstrap Bundle JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+
+
+</body>
+
+</html>

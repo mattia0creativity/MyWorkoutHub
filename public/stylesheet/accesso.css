@@ -1,0 +1,13 @@
+.login-form {
+  
+  max-width: 400px;
+  background-color: rgba(0, 0, 0, 0.7);
+  padding: 2rem;
+  border-radius: 1rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+}
+
+.login-form input {
+  margin-bottom: 1.2rem;
+}
+

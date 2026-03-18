@@ -1,0 +1,252 @@
+:root {
+  --accent-color: #ff5722;
+  --accent-hover: #e64a19;
+  --background-color: #121212;
+  --text-color: #fff;
+  --navbar-bg-color: rgba(18, 18, 18, 0.9);
+  --navbar-border-color: rgba(255, 255, 255, 0.1);
+  --button-bg-color: var(--accent-color);
+  --button-hover-bg-color: var(--accent-hover);
+  --font-family: 'Segoe UI', sans-serif;
+  --font-size-base: 1rem;
+  --font-size-small: 0.8rem;
+  --font-size-large: 1.5rem;
+  --box-shadow-color: rgba(255, 87, 34, 0.4);
+}
+
+body,
+html {
+  height: 100%;
+  margin: 0;
+  font-family: var(--font-family);
+  background-color: var(--background-color);
+  color: var(--text-color);
+  display: flex;
+  flex-direction: column;
+  
+}
+.main {
+  opacity: 0;
+  transition: opacity 0.4s ease-in-out;
+}
+
+.main.loaded {
+  opacity: 1;
+}
+
+
+
+.page-container {
+  flex: 1 0 auto;
+}
+#app {
+  flex: 1; /* Occupa tutto lo spazio rimasto */
+  width: 100%;
+}
+
+main {
+  flex: 1 0 auto;
+}
+
+footer {
+  text-align: center;
+  flex-shrink: 0;
+  
+}
+
+.navbar {
+  padding: 1rem 2rem;
+  background-color: var(--navbar-bg-color);
+  border-bottom: 1px solid var(--navbar-border-color);
+  backdrop-filter: blur(5px);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: var(--font-size-large);
+  color: var(--text-color) !important;
+}
+
+.nav-link {
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--accent-color);
+}
+
+.navbar .navbar-nav {
+  display: flex;
+  align-items: center;
+  margin-right: 120px;
+}
+
+.navbar .nav-item {
+  margin-right: 10px;
+}
+
+.navbar .nav-link {
+  display: flex;
+  align-items: center;
+}
+
+.btn-custom {
+  background-color: var(--button-bg-color);
+  border: none;
+  color: var(--text-color);
+  margin: 0 5px;
+  padding: 0.6rem 1.4rem;
+  font-weight: 600;
+  border-radius: 0.7rem;
+  box-shadow: 0 4px 10px var(--box-shadow-color);
+  transition: background-color 0.3s ease, transform 0.2s ease;
+  cursor: pointer;
+}
+
+.btn-custom:hover {
+  background-color: var(--button-hover-bg-color);
+  transform: translateY(-3px) scale(1.05);
+}
+
+.auth-buttons {
+  position: absolute;
+  top: 120px;
+  right: 30px;
+  z-index: 1000;
+  display: flex;
+  gap: 10px;
+}
+
+
+.hero {
+  position: relative;
+  height: auto;
+  min-height: 100vh;
+  color: var(--text-color);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('../foto/scenic-area-contemporary-gym-and-fitness-with-view-in-wood-black-theme-3d-render_9734383.jpg') no-repeat center center;
+  background-size: cover;
+  filter: blur(4px) brightness(0.6);
+  z-index: -1;
+}
+
+@media (max-width: 768px) {
+  .auth-buttons {
+    position: static;
+    margin-top: 10px;
+    justify-content: flex-end;
+  }
+
+  .auth-buttons button {
+    margin-right: 10px;
+    padding: 0.4rem 1rem;
+    font-size: var(--font-size-small);
+  }
+}
+
+@media (max-width: 480px) {
+  .auth-buttons {
+    display: flex;
+    justify-content: flex-end;
+    width: 100%;
+    gap: 10px;
+  }
+
+  .auth-buttons button {
+    width: auto;
+    padding: 0.3rem 0.8rem;
+    font-size: var(--font-size-small);
+  }
+}
+
+.mobile-menu {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  z-index: 2000;
+  padding: 2rem;
+  display: none;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.mobile-menu.show {
+  display: flex;
+}
+
+.close-menu {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: var(--text-color);
+  font-size: 1.8rem;
+}
+
+.mobile-nav-links {
+  list-style: none;
+  padding: 0;
+  margin-top: 4rem;
+  border-top: 1px solid rgba(255, 255, 255, 0.2);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.mobile-nav-links li {
+  margin: 0;
+  padding: 1rem 0;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.mobile-nav-links li:last-child {
+  border-bottom: none;
+}
+
+.mobile-nav-links a {
+  color: var(--text-color);
+  font-size: 1.4rem;
+  text-decoration: none;
+  display: block;
+  padding-left: 10px;
+  transition: color 0.3s;
+}
+
+.mobile-nav-links a:hover {
+  color: var(--accent-color);
+}
+
+.mobile-auth-buttons {
+  display: flex;
+  flex-direction: column;
+}
+
+.bi-list {
+  font-size: 1.8rem;
+}
+
+.bi-person {
+  font-size: 1.2rem;
+}
+
+messaggi-agg-mod-el{
+  z-index: 1055;
+}
